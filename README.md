@@ -11,15 +11,15 @@ brew install --cask drophaul/tap/drophaul
 
 ### Windows (PowerShell or Scoop)
 ```powershell
-irm https://raw.githubusercontent.com/DropHaul/homebrew-tap/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/drophaul/homebrew-tap/main/install.ps1 | iex
 ```
 Or with [Scoop](https://scoop.sh):
 ```powershell
-scoop bucket add drophaul https://github.com/DropHaul/homebrew-tap
+scoop bucket add drophaul https://github.com/drophaul/homebrew-tap
 scoop install drophaul
 ```
 
 ### Linux
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DropHaul/homebrew-tap/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/drophaul/homebrew-tap/main/install.sh | sh
 ```

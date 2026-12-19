@@ -1,5 +1,5 @@
 $ErrorActionPreference = "Stop"
-$Repo = "DropHaul/homebrew-tap"
+$Repo = "drophaul/homebrew-tap"
 $Arch = if ([System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture -eq [System.Runtime.InteropServices.Architecture]::Arm64) { "arm64" } else { "x64" }
 $Release = Invoke-RestMethod -Uri "https://api.github.com/repos/$Repo/releases/latest"
 $Tag = $Release.tag_name

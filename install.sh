@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 set -eu
 
-REPO="DropHaul/homebrew-tap"
+REPO="drophaul/homebrew-tap"
 ARCH="$(uname -m)"
 case "$ARCH" in
   x86_64|amd64) TARGET_ARCH="x64" ;;
