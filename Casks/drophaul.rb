@@ -1,9 +1,9 @@
 cask "drophaul" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.3.5"
-  sha256 arm:   "3d98d2685a40e3953af5075f938ec8b956a6c67eb54f632d1d2bd14af3caff7d",
-         intel: "3166539efb073136dde96f3a5f9b57895110ad11b402928ebe8597e9afb36a8d"
+  version "1.3.6"
+  sha256 arm:   "327d526185a175ca3f2cf0da3970a09413c51be5d3795172397411b234d5e23b",
+         intel: "0614854e10de3b1f3c761de1e2c3860640deda64d4e9a9e8e565a6b581d78240"
 
   url "https://github.com/drophaul/homebrew-tap/releases/download/v#{version}/DropHaul-#{version}-mac-#{arch}.dmg"
   name "DropHaul"
