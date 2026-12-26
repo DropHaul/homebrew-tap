@@ -1,0 +1,12 @@
+PackageIdentifier: DropHaul.DropHaul
+PackageVersion: 1.3.9
+PackageLocale: en-US
+Publisher: DropHaul
+PublisherUrl: https://www.drophaul.app
+PublisherSupportUrl: https://www.drophaul.app/contact
+PackageName: DropHaul
+PackageUrl: https://www.drophaul.app/download
+License: Proprietary
+ShortDescription: Portable sanitation dispatch, routing, billing, and field service desktop app.
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
