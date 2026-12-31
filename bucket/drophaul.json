@@ -1,16 +1,16 @@
 {
-  "version": "1.3.10",
+  "version": "1.3.11",
   "description": "Portable sanitation dispatch, routing, billing, and field service desktop app",
   "homepage": "https://www.drophaul.app/download",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/drophaul/homebrew-tap/releases/download/v1.3.10/DropHaul-1.3.10-win-x64.exe",
-      "hash": "48d1a7c53ae0fc5bcdb26740bc723eaa95be476a19bc5a6033715802a5e52ba2"
+      "url": "https://github.com/drophaul/homebrew-tap/releases/download/v1.3.11/DropHaul-1.3.11-win-x64.exe",
+      "hash": "a485e10d871d34ba1a7c1e35f773b560f3d4e71021832bca9cf2156f3af03c9a"
     },
     "arm64": {
-      "url": "https://github.com/drophaul/homebrew-tap/releases/download/v1.3.10/DropHaul-1.3.10-win-arm64.exe",
-      "hash": "380964b4ef8afa758f3430adaa9cb726c0b1556a495cf5f426f9a1c58b351631"
+      "url": "https://github.com/drophaul/homebrew-tap/releases/download/v1.3.11/DropHaul-1.3.11-win-arm64.exe",
+      "hash": "9026622d5e5995b78846e3645239f476c77fb93f666e6771e930bb709c9b609a"
     }
   },
   "installer": {

@@ -1,0 +1,14 @@
+PackageIdentifier: DropHaul.DropHaul
+PackageVersion: 1.3.11
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/drophaul/homebrew-tap/releases/download/v1.3.11/DropHaul-1.3.11-win-x64.exe
+    InstallerSha256: A485E10D871D34BA1A7C1E35F773B560F3D4E71021832BCA9CF2156F3AF03C9A
+  - Architecture: arm64
+    InstallerUrl: https://github.com/drophaul/homebrew-tap/releases/download/v1.3.11/DropHaul-1.3.11-win-arm64.exe
+    InstallerSha256: 9026622D5E5995B78846E3645239F476C77FB93F666E6771E930BB709C9B609A
+ManifestType: installer
+ManifestVersion: 1.6.0
